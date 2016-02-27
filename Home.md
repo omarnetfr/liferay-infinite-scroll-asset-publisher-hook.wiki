@@ -10,16 +10,16 @@ Installation instructions :
 > **Variables that are injected implicitly :**
 
 >entryTitle
-summary
-viewURL
+>summary
+>viewURL
 
 > **Explicit variables thar must be selected into metadata configuration menu** :
 > 
 >createDate
-modifiedDate
-publishDate
-priority
-author
-viewCount
-categories
-tags
+>modifiedDate
+>publishDate
+>priority
+>author
+>viewCount
+>categories
+>tags
