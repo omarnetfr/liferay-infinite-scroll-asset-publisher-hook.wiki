@@ -24,3 +24,21 @@ Installation instructions :
 >* viewCount
 >* categories
 >* tags
+
+***
+
+Example :
+-------------
+
+```html
+<li class="asset-item">
+     <div class="asset-item-body">
+           <strong>{entryTitle}</strong> <br>
+           <small class="asset-item-date">{publishDate}</small>
+           <div class="well asset-item-summary">{summary}</div>
+           <div class="pull-right">
+               <a class="btn btn-xs btn-white" href="{viewURL}"> {[Liferay.Language.get('read-more')]}<span class="hide-accessible">{[Liferay.Language.get('about')]} {entryTitle}</span> &raquo; </a>
+          </div>
+     </div>
+</li>
+```
